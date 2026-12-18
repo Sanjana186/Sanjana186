@@ -1,4 +1,4 @@
-# 🦉 Hello, fellow wanderer
+<!--# 🦉 Hello, fellow wanderer
 
 *A Ravenclaw with a cup of tea, a stack of half-finished projects, and an unreasonable number of browser tabs open.*
 
@@ -44,3 +44,4 @@ I write code, break it, and then politely ask it to work. Currently teaching mac
 <br/>
 
 *Mischief managed.* ⚡
+-->
